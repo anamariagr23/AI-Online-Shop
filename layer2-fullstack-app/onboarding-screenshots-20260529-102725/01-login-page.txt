@@ -1,0 +1,1 @@
+Application redirected to login page, showing Sign In form with email/password fields and a Register link for new users.

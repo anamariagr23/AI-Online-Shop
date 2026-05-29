@@ -1,0 +1,1 @@
+Registration successful! User onboarduser@example.com created and redirected to Sign In page to authenticate.

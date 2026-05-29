@@ -1,0 +1,1 @@
+Success notification confirming "Wireless Headphones was added to your cart" displayed as a modal overlay.

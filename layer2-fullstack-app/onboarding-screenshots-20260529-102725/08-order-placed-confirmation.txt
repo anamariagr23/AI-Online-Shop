@@ -1,0 +1,1 @@
+Order successfully placed! Confirmation message displayed: "Your order is being processed." Cart is now empty with option to browse products again.

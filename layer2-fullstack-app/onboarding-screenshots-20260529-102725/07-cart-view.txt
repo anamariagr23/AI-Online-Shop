@@ -1,0 +1,1 @@
+Cart page displaying Wireless Headphones (quantity: 1, price: $149.99) with order summary showing 1 item and $149.99 subtotal, plus Place Order and Clear Cart buttons.

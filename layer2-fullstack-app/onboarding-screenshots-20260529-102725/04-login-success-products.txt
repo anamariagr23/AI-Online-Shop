@@ -1,0 +1,1 @@
+Login successful! User authenticated as onboarduser@example.com and viewing the product catalog with multiple categories: Electronics (Wireless Headphones, Smart Watch, Bluetooth Speaker), Clothing (Cotton T-Shirt, Denim Jeans), Home & Garden (Garden Hose, LED Desk Lamp), and Sports (Yoga Mat, Running Shoes, Fitness Tracker).

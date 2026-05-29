@@ -1,0 +1,1 @@
+Product detail page showing Wireless Headphones ($149.99, 0.25g) from Electronics category with description, quantity selector (default 1), and total price calculation with Add to Cart button.

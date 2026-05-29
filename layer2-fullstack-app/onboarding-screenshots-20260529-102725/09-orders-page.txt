@@ -1,0 +1,1 @@
+Orders history page displaying all orders including the newly created order (ID: b0347558-5d75-47ef-a5c4-ba7090031150) at the bottom with 1 item totaling $149.99, timestamped 2026-05-29T10:28:50. Previous mock orders are also visible.
