@@ -31,6 +31,7 @@ export const MOCK_PRODUCTS: ProductDto[] = [
         price: 149.99,
         weight: 0.25,
         category: MOCK_CATEGORIES[0],
+        supplier: null,
         imageUrl: 'https://picsum.photos/seed/headphones/400/300'
     },
     {
@@ -40,6 +41,7 @@ export const MOCK_PRODUCTS: ProductDto[] = [
         price: 299.99,
         weight: 0.05,
         category: MOCK_CATEGORIES[0],
+        supplier: null,
         imageUrl: 'https://picsum.photos/seed/smartwatch/400/300'
     },
     {
@@ -49,6 +51,7 @@ export const MOCK_PRODUCTS: ProductDto[] = [
         price: 79.99,
         weight: 0.5,
         category: MOCK_CATEGORIES[0],
+        supplier: null,
         imageUrl: 'https://picsum.photos/seed/speaker/400/300'
     },
     {
@@ -58,6 +61,7 @@ export const MOCK_PRODUCTS: ProductDto[] = [
         price: 24.99,
         weight: 0.2,
         category: MOCK_CATEGORIES[1],
+        supplier: null,
         imageUrl: 'https://picsum.photos/seed/tshirt/400/300'
     },
     {
@@ -67,6 +71,7 @@ export const MOCK_PRODUCTS: ProductDto[] = [
         price: 59.99,
         weight: 0.6,
         category: MOCK_CATEGORIES[1],
+        supplier: null,
         imageUrl: 'https://picsum.photos/seed/jeans/400/300'
     },
     {
@@ -76,6 +81,7 @@ export const MOCK_PRODUCTS: ProductDto[] = [
         price: 34.99,
         weight: 2.5,
         category: MOCK_CATEGORIES[2],
+        supplier: null,
         imageUrl: 'https://picsum.photos/seed/hose/400/300'
     },
     {
@@ -85,6 +91,7 @@ export const MOCK_PRODUCTS: ProductDto[] = [
         price: 44.99,
         weight: 0.8,
         category: MOCK_CATEGORIES[2],
+        supplier: null,
         imageUrl: 'https://picsum.photos/seed/lamp/400/300'
     },
     {
@@ -94,6 +101,7 @@ export const MOCK_PRODUCTS: ProductDto[] = [
         price: 29.99,
         weight: 1.2,
         category: MOCK_CATEGORIES[3],
+        supplier: null,
         imageUrl: 'https://picsum.photos/seed/yogamat/400/300'
     },
     {
@@ -103,6 +111,7 @@ export const MOCK_PRODUCTS: ProductDto[] = [
         price: 89.99,
         weight: 0.7,
         category: MOCK_CATEGORIES[3],
+        supplier: null,
         imageUrl: 'https://picsum.photos/seed/shoes/400/300'
     },
     {
@@ -112,6 +121,7 @@ export const MOCK_PRODUCTS: ProductDto[] = [
         price: 69.99,
         weight: 0.03,
         category: MOCK_CATEGORIES[3],
+        supplier: null,
         imageUrl: 'https://picsum.photos/seed/tracker/400/300'
     }
 ];

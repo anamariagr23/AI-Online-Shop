@@ -37,7 +37,10 @@
       "Bash(pip list:*)",
       "Bash(git *)",
       "Bash(npx ng *)",
-      "Bash(npm test *)"
+      "Bash(npm test *)",
+      "Bash(docker-compose down *)",
+      "Bash(docker-compose up *)",
+      "Bash(netstat -ano)"
     ],
     "deny": [
       "Bash(git push:*)",

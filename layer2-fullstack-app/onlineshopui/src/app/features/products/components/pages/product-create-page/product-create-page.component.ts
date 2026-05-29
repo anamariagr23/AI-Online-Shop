@@ -1,6 +1,6 @@
 import { Component, OnInit, inject, signal, effect, ChangeDetectionStrategy } from '@angular/core';
 import { Router } from '@angular/router';
-import { take } from 'rxjs';
+import { take, forkJoin } from 'rxjs';
 import { CardComponent } from '../../../../../clib/components/card/card.component';
 import { SpinnerComponent } from '../../../../../clib/components/spinner/spinner.component';
 import { ProductFormComponent } from '../../views/product-form/product-form.component';
@@ -23,6 +23,7 @@ export class ProductCreatePageComponent implements OnInit {
 
     readonly form = createProductForm();
     readonly categories = this.productService.categories;
+    readonly suppliers = this.productService.suppliers;
     readonly loading = this.productService.loading;
     readonly isSubmitting = signal(false);
 
@@ -38,7 +39,10 @@ export class ProductCreatePageComponent implements OnInit {
     }
 
     ngOnInit(): void {
-        this.productService.loadCategories().pipe(take(1)).subscribe();
+        forkJoin([
+            this.productService.loadCategories(),
+            this.productService.loadSuppliers()
+        ]).pipe(take(1)).subscribe();
     }
 
     onSubmit(): void {
@@ -54,7 +58,8 @@ export class ProductCreatePageComponent implements OnInit {
             price: formValue.price,
             weight: formValue.weight,
             imageUrl: formValue.imageUrl,
-            categoryId: formValue.categoryId
+            categoryId: formValue.categoryId,
+            supplierId: formValue.supplierId || null
         };
 
         this.isSubmitting.set(true);
