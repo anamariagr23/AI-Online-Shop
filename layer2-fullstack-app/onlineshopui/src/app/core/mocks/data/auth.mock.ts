@@ -16,5 +16,9 @@ export const MOCK_REGISTER_REQUEST: RegisterRequestDto = {
     email: 'newuser@example.com',
     firstName: 'New',
     lastName: 'User',
-    password: 'password123'
+    password: 'password123',
+    country: 'Romania',
+    city: 'Cluj-Napoca',
+    county: 'Cluj',
+    streetAddress: 'Strada Memorandumului 28'
 };

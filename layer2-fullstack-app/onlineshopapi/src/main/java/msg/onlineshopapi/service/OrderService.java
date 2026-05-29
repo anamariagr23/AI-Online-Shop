@@ -37,6 +37,18 @@ public class OrderService {
     @Transactional
     public Order createOrder(Order order, String email) {
         resolveUser(order, email);
+
+        if (order.getUser().getAddress() == null) {
+            throw new IllegalStateException("User address is required to create an order");
+        }
+
+        order.setAddress(Address.builder()
+                .country(order.getUser().getAddress().getCountry())
+                .city(order.getUser().getAddress().getCity())
+                .county(order.getUser().getAddress().getCounty())
+                .streetAddress(order.getUser().getAddress().getStreetAddress())
+                .build());
+
         Set<OrderDetail> orderDetails = mergeDuplicateProducts(order.getOrderDetails());
         Map<UUID, Integer> quantityByProduct = orderDetails.stream()
                 .collect(Collectors.toMap(d -> d.getProduct().getId(), OrderDetail::getQuantity));

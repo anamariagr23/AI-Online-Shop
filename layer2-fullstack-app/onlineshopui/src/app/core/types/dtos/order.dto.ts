@@ -1,6 +1,8 @@
 import { AddressDto, LocationDto } from './location.dto';
 import { ProductDto } from './product.dto';
 
+export type { AddressDto };
+
 export type OrderDto = {
     id: string;
     userId: string;

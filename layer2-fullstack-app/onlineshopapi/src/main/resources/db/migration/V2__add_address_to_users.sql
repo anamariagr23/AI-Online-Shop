@@ -1,0 +1,5 @@
+ALTER TABLE users
+    ADD COLUMN country VARCHAR(100),
+    ADD COLUMN city VARCHAR(100),
+    ADD COLUMN county VARCHAR(100),
+    ADD COLUMN street_address VARCHAR(255);

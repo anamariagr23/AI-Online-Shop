@@ -1,6 +1,7 @@
 package msg.onlineshopapi.integration;
 
 import msg.onlineshopapi.exception.OrderNotProcessableException;
+import msg.onlineshopapi.model.Address;
 import msg.onlineshopapi.model.Location;
 import msg.onlineshopapi.model.Order;
 import msg.onlineshopapi.model.OrderDetail;
@@ -106,6 +107,12 @@ class OrderServiceTest {
                 .email("john.doe@test.com")
                 .password("encodedPassword")
                 .role(UserRole.CUSTOMER)
+                .address(Address.builder()
+                        .country("Romania")
+                        .city("Cluj-Napoca")
+                        .county("Cluj")
+                        .streetAddress("Strada Memorandumului 28")
+                        .build())
                 .build();
         user = userRepository.save(user);
 

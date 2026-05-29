@@ -8,6 +8,10 @@ export type RegisterRequestDto = {
     firstName: string;
     lastName: string;
     password: string;
+    country: string;
+    city: string;
+    county: string;
+    streetAddress: string;
 };
 
 export type JwtPayloadDto = {

@@ -12,4 +12,8 @@ public class RegisterRequestDto {
     private String lastName;
     private String email;
     private String password;
+    private String country;
+    private String city;
+    private String county;
+    private String streetAddress;
 }

@@ -17,6 +17,22 @@ export function createRegisterForm(): FormGroup {
         password: new FormControl<string>('', {
             nonNullable: true,
             validators: [Validators.required, Validators.minLength(4)]
+        }),
+        country: new FormControl<string>('', {
+            nonNullable: true,
+            validators: [Validators.required, Validators.minLength(2)]
+        }),
+        city: new FormControl<string>('', {
+            nonNullable: true,
+            validators: [Validators.required, Validators.minLength(2)]
+        }),
+        county: new FormControl<string>('', {
+            nonNullable: true,
+            validators: [Validators.required, Validators.minLength(2)]
+        }),
+        streetAddress: new FormControl<string>('', {
+            nonNullable: true,
+            validators: [Validators.required, Validators.minLength(5)]
         })
     });
 }
